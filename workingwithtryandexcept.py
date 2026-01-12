@@ -11,4 +11,5 @@ except ValueError:
     ValueError: when the built-in function receives a wrong argument
     EOFError: if End-Of-File is hit without reading any data
     ImportError: if it is unable to find the module
+    and many more
     """
